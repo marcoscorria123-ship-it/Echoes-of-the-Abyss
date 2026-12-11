@@ -1,0 +1,6 @@
+{
+  "name": "Echoes of the Abyss",
+  "description": "Um Metroidvania 2D de fantasia sombria em Nymora. Controle Nox através de ruínas esquecidas, enfrente sentinelas corrompidas e descubra os segredos das memórias do Abismo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
